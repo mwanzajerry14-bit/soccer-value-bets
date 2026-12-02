@@ -1,7 +1,7 @@
 {
- "run_id": "analysis_2026-12-02_225940",
+ "run_id": "analysis_2026-12-02_192733",
  "run_date": "2026-12-02",
- "generated_utc": "2026-12-01T22:59:40Z",
+ "generated_utc": "2026-12-02T19:27:33Z",
  "version": "site-totals-1.0",
  "window": [
   "2026-12-02",
@@ -10,13 +10,13 @@
   "2026-12-05"
  ],
  "counts": {
-  "fixtures_discovered": 65,
-  "analysed": 65,
+  "fixtures_discovered": 64,
+  "analysed": 64,
   "excluded": 0,
-  "ou25_candidates": 37,
-  "ou55_candidates": 32,
+  "ou25_candidates": 36,
+  "ou55_candidates": 31,
   "snapshots": {
-   "inserted": 130
+   "reused": 128
   },
   "settled": 0,
   "unresolved": 0
