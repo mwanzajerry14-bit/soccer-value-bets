@@ -1,14 +1,14 @@
 {
- "generated_at_utc": "2026-12-03T17:29:42Z",
- "generated_at_cat": "03 Dec 2026, 19:29 CAT",
- "lusaka_today": "2026-12-03",
- "min_date": "2026-09-04",
- "max_date": "2026-12-13",
+ "generated_at_utc": "2026-12-04T05:28:40Z",
+ "generated_at_cat": "04 Dec 2026, 07:28 CAT",
+ "lusaka_today": "2026-12-04",
+ "min_date": "2026-09-05",
+ "max_date": "2026-12-14",
  "window4": [
-  "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "days": {
   "2026-10-24": [
@@ -6650,7 +6650,7 @@
       "sel": "under",
       "odds": 2.42,
       "book": "1xBet",
-      "status": "pending"
+      "status": "won"
      }
     ]
    },
@@ -6712,7 +6712,7 @@
       "sel": "home",
       "odds": 1.57,
       "book": "Coolbet",
-      "status": "pending"
+      "status": "won"
      }
     ]
    },
@@ -6792,7 +6792,7 @@
       "sel": "under",
       "odds": 2.2,
       "book": "1xBet",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -6877,7 +6877,7 @@
     "home": "Tottenham Hotspur",
     "away": "Fulham",
     "kickoff": "22:00",
-    "status": "scheduled",
+    "status": "awaiting-result",
     "score": null,
     "verified": true,
     "completeness": 90.0,
@@ -6939,7 +6939,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.8077568821370942,
+    "o25": 0.807781543061905,
     "o35": null,
     "conf": "high",
     "picks": []
@@ -7049,7 +7049,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.6541930174741591,
+    "o25": 0.6550067232282246,
     "o35": null,
     "conf": "high",
     "picks": []
@@ -7121,7 +7121,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.6374157960398183,
+    "o25": 0.6374209971543443,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -7219,7 +7219,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.6609870709946407,
+    "o25": 0.6674935473459269,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -7424,7 +7424,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.47122570647189665,
+    "o25": 0.4716532618769379,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -7589,7 +7589,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.6774138812325443,
+    "o25": 0.677414741732642,
     "o35": null,
     "conf": "high",
     "picks": []
@@ -7666,9 +7666,9 @@
     "status": "scheduled",
     "score": null,
     "verified": false,
-    "completeness": 55.0,
+    "completeness": 45.0,
     "pub": "failed",
-    "note": "Insufficient data for a reliable prediction (completeness 55% < 60%)",
+    "note": "Insufficient data for a reliable prediction (completeness 45% < 60%)",
     "o25": null,
     "o35": null,
     "conf": null,
@@ -7767,7 +7767,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.6777183011612388,
+    "o25": 0.6777189679140929,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -7818,7 +7818,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.44052020913253065,
+    "o25": 0.4405295538168454,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -7914,7 +7914,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.42423651147585817,
+    "o25": 0.4242431572902538,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -7967,7 +7967,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.7841397066878859,
+    "o25": 0.7841403940685318,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -8036,7 +8036,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.49504989913831493,
+    "o25": 0.4959995545627293,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -8134,7 +8134,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.3277015312619001,
+    "o25": 0.3351844747384904,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -8214,7 +8214,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.5688811786910686,
+    "o25": 0.5688839008326071,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -8316,7 +8316,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.479993470240784,
+    "o25": 0.47999448448180204,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -8430,7 +8430,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.6901590977601881,
+    "o25": 0.6901664267074941,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -8474,7 +8474,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.7219057097234166,
+    "o25": 0.7219281949718568,
     "o35": null,
     "conf": "high",
     "picks": []
@@ -8526,12 +8526,20 @@
     "score": null,
     "verified": true,
     "completeness": 90.0,
-    "pub": "withheld",
-    "note": "Prediction withheld - model output failed validation: DC/1X2 inconsistency",
-    "o25": null,
+    "pub": "published",
+    "note": "",
+    "o25": 0.2028364989527313,
     "o35": null,
-    "conf": null,
-    "picks": []
+    "conf": "high",
+    "picks": [
+     {
+      "market": "OU25",
+      "sel": "under",
+      "odds": 1.46,
+      "book": "Betsson",
+      "status": "pending"
+     }
+    ]
    },
    {
     "fid": "the-odds-api:65e3e0b887e4d44cd4a1eb7bbaa3c722",
@@ -8564,7 +8572,7 @@
     "completeness": 90.0,
     "pub": "published",
     "note": "",
-    "o25": 0.683126643425197,
+    "o25": 0.68313056745522,
     "o35": null,
     "conf": "high",
     "picks": [
@@ -8657,13 +8665,13 @@
     "kickoff": "19:00",
     "status": "scheduled",
     "score": null,
-    "verified": false,
-    "completeness": 0.0,
-    "pub": "",
+    "verified": true,
+    "completeness": 85.0,
+    "pub": "published",
     "note": "",
     "o25": null,
     "o35": null,
-    "conf": null,
+    "conf": "moderate",
     "picks": []
    },
    {
@@ -8675,13 +8683,13 @@
     "kickoff": "19:00",
     "status": "scheduled",
     "score": null,
-    "verified": false,
-    "completeness": 0.0,
-    "pub": "",
+    "verified": true,
+    "completeness": 85.0,
+    "pub": "published",
     "note": "",
     "o25": null,
     "o35": null,
-    "conf": null,
+    "conf": "moderate",
     "picks": []
    },
    {
@@ -8693,10 +8701,10 @@
     "kickoff": "19:30",
     "status": "scheduled",
     "score": null,
-    "verified": false,
-    "completeness": 0.0,
-    "pub": "",
-    "note": "",
+    "verified": true,
+    "completeness": 90.0,
+    "pub": "withheld",
+    "note": "Prediction withheld - model output failed validation: DC/1X2 inconsistency",
     "o25": null,
     "o35": null,
     "conf": null,
@@ -8711,14 +8719,29 @@
     "kickoff": "21:45",
     "status": "scheduled",
     "score": null,
-    "verified": false,
-    "completeness": 0.0,
-    "pub": "",
+    "verified": true,
+    "completeness": 90.0,
+    "pub": "published",
     "note": "",
-    "o25": null,
+    "o25": 0.40461502658283816,
     "o35": null,
-    "conf": null,
-    "picks": []
+    "conf": "high",
+    "picks": [
+     {
+      "market": "OU25",
+      "sel": "under",
+      "odds": 2.25,
+      "book": "1xBet",
+      "status": "pending"
+     },
+     {
+      "market": "1X2",
+      "sel": "away",
+      "odds": 5.5,
+      "book": "Unibet (SE)",
+      "status": "pending"
+     }
+    ]
    },
    {
     "fid": "the-odds-api:9035077cf66552dd82691284970bad78",
@@ -8729,10 +8752,10 @@
     "kickoff": "22:00",
     "status": "scheduled",
     "score": null,
-    "verified": false,
-    "completeness": 0.0,
-    "pub": "",
-    "note": "",
+    "verified": true,
+    "completeness": 85.0,
+    "pub": "withheld",
+    "note": "Prediction withheld - model output failed validation: DC/1X2 inconsistency",
     "o25": null,
     "o35": null,
     "conf": null,
@@ -8747,10 +8770,10 @@
     "kickoff": "22:00",
     "status": "scheduled",
     "score": null,
-    "verified": false,
-    "completeness": 0.0,
-    "pub": "",
-    "note": "",
+    "verified": true,
+    "completeness": 90.0,
+    "pub": "withheld",
+    "note": "Prediction withheld - model output failed validation: DC/1X2 inconsistency",
     "o25": null,
     "o35": null,
     "conf": null,
@@ -8765,13 +8788,13 @@
     "kickoff": "22:15",
     "status": "scheduled",
     "score": null,
-    "verified": false,
-    "completeness": 0.0,
-    "pub": "",
+    "verified": true,
+    "completeness": 90.0,
+    "pub": "published",
     "note": "",
-    "o25": null,
+    "o25": 0.4468385558770142,
     "o35": null,
-    "conf": null,
+    "conf": "high",
     "picks": []
    }
   ],
@@ -9375,6 +9398,24 @@
   ],
   "2026-12-13": [
    {
+    "fid": "the-odds-api:1f18c4cf2536a1408b75cb4b177fdd8b",
+    "league": "Netherlands Eredivisie",
+    "country": "Netherlands",
+    "home": "Psv Eindhoven",
+    "away": "Telstar",
+    "kickoff": "13:15",
+    "status": "scheduled",
+    "score": null,
+    "verified": false,
+    "completeness": 0.0,
+    "pub": "",
+    "note": "",
+    "o25": null,
+    "o35": null,
+    "conf": null,
+    "picks": []
+   },
+   {
     "fid": "the-odds-api:e13b3fcbc90c658c72551d15ac24dbff",
     "league": "Italy Serie A",
     "country": "Italy",
@@ -9417,6 +9458,42 @@
     "home": "Ath Madrid",
     "away": "Valencia",
     "kickoff": "15:00",
+    "status": "scheduled",
+    "score": null,
+    "verified": false,
+    "completeness": 0.0,
+    "pub": "",
+    "note": "",
+    "o25": null,
+    "o35": null,
+    "conf": null,
+    "picks": []
+   },
+   {
+    "fid": "the-odds-api:98c234aac7b1dda0450f78a892f1e986",
+    "league": "Netherlands Eredivisie",
+    "country": "Netherlands",
+    "home": "Groningen",
+    "away": "Feyenoord",
+    "kickoff": "15:30",
+    "status": "scheduled",
+    "score": null,
+    "verified": false,
+    "completeness": 0.0,
+    "pub": "",
+    "note": "",
+    "o25": null,
+    "o35": null,
+    "conf": null,
+    "picks": []
+   },
+   {
+    "fid": "the-odds-api:e3e887e9ac188830d5c0bdd0748355e7",
+    "league": "Netherlands Eredivisie",
+    "country": "Netherlands",
+    "home": "Willem Ii",
+    "away": "Den Haag",
+    "kickoff": "15:30",
     "status": "scheduled",
     "score": null,
     "verified": false,
@@ -9561,6 +9638,24 @@
     "home": "Deportivo La Coruna",
     "away": "Athletic Club",
     "kickoff": "17:15",
+    "status": "scheduled",
+    "score": null,
+    "verified": false,
+    "completeness": 0.0,
+    "pub": "",
+    "note": "",
+    "o25": null,
+    "o35": null,
+    "conf": null,
+    "picks": []
+   },
+   {
+    "fid": "the-odds-api:3d8e4e5f6b6a90c79e1e86e54903c972",
+    "league": "Netherlands Eredivisie",
+    "country": "Netherlands",
+    "home": "Az Alkmaar",
+    "away": "Nijmegen",
+    "kickoff": "17:45",
     "status": "scheduled",
     "score": null,
     "verified": false,
@@ -9735,6 +9830,24 @@
     "picks": []
    },
    {
+    "fid": "the-odds-api:0fd25d85589a571a7fa15bd76f9f6c2a",
+    "league": "Netherlands Eredivisie",
+    "country": "Netherlands",
+    "home": "Ajax",
+    "away": "Cambuur",
+    "kickoff": "21:00",
+    "status": "scheduled",
+    "score": null,
+    "verified": false,
+    "completeness": 0.0,
+    "pub": "",
+    "note": "",
+    "o25": null,
+    "o35": null,
+    "conf": null,
+    "picks": []
+   },
+   {
     "fid": "the-odds-api:db66ca98c55cc867b1bec7b9522dd070",
     "league": "France Ligue 1",
     "country": "France",
@@ -9776,6 +9889,80 @@
     "country": "Spain",
     "home": "Real Madrid",
     "away": "Osasuna",
+    "kickoff": "22:00",
+    "status": "scheduled",
+    "score": null,
+    "verified": false,
+    "completeness": 0.0,
+    "pub": "",
+    "note": "",
+    "o25": null,
+    "o35": null,
+    "conf": null,
+    "picks": []
+   }
+  ],
+  "2026-12-14": [
+   {
+    "fid": "the-odds-api:782e788027c3b83404872cc28710d661",
+    "league": "Italy Serie A",
+    "country": "Italy",
+    "home": "Atalanta",
+    "away": "Genoa",
+    "kickoff": "19:30",
+    "status": "scheduled",
+    "score": null,
+    "verified": false,
+    "completeness": 0.0,
+    "pub": "",
+    "note": "",
+    "o25": null,
+    "o35": null,
+    "conf": null,
+    "picks": []
+   },
+   {
+    "fid": "the-odds-api:69e8360e54f526b39c6a48eb5082592d",
+    "league": "Italy Serie A",
+    "country": "Italy",
+    "home": "Juventus",
+    "away": "Monza",
+    "kickoff": "21:45",
+    "status": "scheduled",
+    "score": null,
+    "verified": false,
+    "completeness": 0.0,
+    "pub": "",
+    "note": "",
+    "o25": null,
+    "o35": null,
+    "conf": null,
+    "picks": []
+   },
+   {
+    "fid": "the-odds-api:3687b7421ae896a7d4f204ac3a424207",
+    "league": "England Premier League",
+    "country": "England",
+    "home": "Hull City",
+    "away": "Tottenham Hotspur",
+    "kickoff": "22:00",
+    "status": "scheduled",
+    "score": null,
+    "verified": false,
+    "completeness": 0.0,
+    "pub": "",
+    "note": "",
+    "o25": null,
+    "o35": null,
+    "conf": null,
+    "picks": []
+   },
+   {
+    "fid": "the-odds-api:1d1a2c119065ac2e071edcbb245bed65",
+    "league": "Spain La Liga",
+    "country": "Spain",
+    "home": "Espanol",
+    "away": "Celta Vigo",
     "kickoff": "22:00",
     "status": "scheduled",
     "score": null,

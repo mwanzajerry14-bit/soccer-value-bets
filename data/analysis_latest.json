@@ -1,26 +1,26 @@
 {
- "run_id": "analysis_2026-12-03_040839",
- "run_date": "2026-12-03",
- "generated_utc": "2026-12-03T04:08:39Z",
+ "run_id": "analysis_2026-12-04_052834",
+ "run_date": "2026-12-04",
+ "generated_utc": "2026-12-04T05:28:34Z",
  "version": "site-totals-1.0",
  "window": [
-  "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "counts": {
-  "fixtures_discovered": 82,
-  "analysed": 82,
+  "fixtures_discovered": 88,
+  "analysed": 88,
   "excluded": 0,
   "ou25_candidates": 42,
-  "ou55_candidates": 37,
+  "ou55_candidates": 38,
   "snapshots": {
-   "revised": 98,
-   "inserted": 66
+   "revised": 162,
+   "inserted": 14
   },
-  "settled": 0,
-  "unresolved": 32
+  "settled": 32,
+  "unresolved": 2
  },
  "notes": [
   "Tracked-leagues-only mode: the page does not claim a worldwide 100+ match scan.",
@@ -28,17 +28,17 @@
  ],
  "metrics": {
   "OU25": {
-   "n": 3,
-   "brier": 0.1782,
-   "ece": 0.1734,
+   "n": 19,
+   "brier": 0.1674,
+   "ece": 0.1783,
    "meaningful": false,
    "calibrated": false,
    "note": "metrics are not statistically meaningful until at least 30 settled snapshots"
   },
   "OU55": {
-   "n": 3,
-   "brier": 0.0183,
-   "ece": 0.1302,
+   "n": 19,
+   "brier": 0.013,
+   "ece": 0.1007,
    "meaningful": false,
    "calibrated": false,
    "note": "metrics are not statistically meaningful until at least 30 settled snapshots"
