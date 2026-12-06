@@ -1,25 +1,25 @@
 {
- "run_id": "analysis_2026-12-05_133930",
- "run_date": "2026-12-05",
- "generated_utc": "2026-12-05T13:39:30Z",
+ "run_id": "analysis_2026-12-06_135118",
+ "run_date": "2026-12-06",
+ "generated_utc": "2026-12-06T13:51:18Z",
  "version": "site-totals-1.0",
  "window": [
-  "2026-12-05",
   "2026-12-06",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "counts": {
-  "fixtures_discovered": 77,
-  "analysed": 77,
+  "fixtures_discovered": 31,
+  "analysed": 31,
   "excluded": 0,
-  "ou25_candidates": 38,
-  "ou55_candidates": 34,
+  "ou25_candidates": 9,
+  "ou55_candidates": 9,
   "snapshots": {
-   "revised": 154
+   "revised": 62
   },
-  "settled": 2,
-  "unresolved": 14
+  "settled": 0,
+  "unresolved": 96
  },
  "notes": [
   "Tracked-leagues-only mode: the page does not claim a worldwide 100+ match scan.",
