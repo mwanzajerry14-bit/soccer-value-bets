@@ -1,0 +1,3 @@
+date,day_label,kickoff_local,league,country,fixture_id,home,away,market,selection,book,odds,p_model,p_fair,p_raw,edge,ev,confidence,completeness,stake
+2026-12-07,Today,Mon 07 Dec · 21:45 CAT,Italy Serie A,Italy,the-odds-api:e14f8c52d44db0f33abb0c108145fb09,fiorentina,cagliari,OU25,under,1xBet,2.14,0.5953820157194254,0.4585019376879624,0.4672897196261682,0.13688007803146301,0.2741175136395704,high,90.0,15.0
+2026-12-07,Today,Mon 07 Dec · 21:45 CAT,Italy Serie A,Italy,the-odds-api:e14f8c52d44db0f33abb0c108145fb09,fiorentina,cagliari,1X2,away,Unibet (SE),5.3,0.29880859187851216,0.19793072518752267,0.18867924528301888,0.1008778666909895,0.5836855369561145,high,90.0,15.0
