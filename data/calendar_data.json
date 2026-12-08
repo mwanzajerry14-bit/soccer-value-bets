@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-08T04:37:16Z",
- "generated_at_cat": "08 Dec 2026, 06:37 CAT",
+ "generated_at_utc": "2026-12-08T15:48:40Z",
+ "generated_at_cat": "08 Dec 2026, 17:48 CAT",
  "lusaka_today": "2026-12-08",
  "min_date": "2026-09-09",
  "max_date": "2026-12-18",
@@ -7130,7 +7130,7 @@
       "sel": "home",
       "odds": 2.15,
       "book": "GTbets",
-      "status": "pending"
+      "status": "won"
      }
     ]
    },
@@ -7228,14 +7228,14 @@
       "sel": "home",
       "odds": 1.68,
       "book": "1xBet",
-      "status": "pending"
+      "status": "lost"
      },
      {
       "market": "OU25",
       "sel": "over",
       "odds": 1.59,
       "book": "Betsson",
-      "status": "pending"
+      "status": "won"
      }
     ]
    },
@@ -7261,21 +7261,21 @@
       "sel": "under",
       "odds": 2.45,
       "book": "Tipico",
-      "status": "pending"
+      "status": "won"
      },
      {
       "market": "1X2",
       "sel": "away",
       "odds": 8.0,
       "book": "1xBet",
-      "status": "pending"
+      "status": "won"
      },
      {
       "market": "1X2",
       "sel": "draw",
       "odds": 5.2,
       "book": "Tipico",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -7301,7 +7301,7 @@
       "sel": "home",
       "odds": 1.55,
       "book": "1xBet",
-      "status": "pending"
+      "status": "won"
      }
     ]
    },
@@ -7363,7 +7363,7 @@
       "sel": "away",
       "odds": 14.5,
       "book": "Nordic Bet",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -7407,7 +7407,7 @@
       "sel": "home",
       "odds": 1.82,
       "book": "Pinnacle",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -7433,7 +7433,7 @@
       "sel": "under",
       "odds": 2.23,
       "book": "Unibet (SE)",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -7477,7 +7477,7 @@
       "sel": "under",
       "odds": 3.25,
       "book": "William Hill",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -7539,14 +7539,14 @@
       "sel": "over",
       "odds": 1.25,
       "book": "Betsson",
-      "status": "pending"
+      "status": "won"
      },
      {
       "market": "1X2",
       "sel": "home",
       "odds": 6.0,
       "book": "Unibet (SE)",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -7572,7 +7572,7 @@
       "sel": "under",
       "odds": 2.08,
       "book": "1xBet",
-      "status": "pending"
+      "status": "won"
      }
     ]
    },
@@ -7616,7 +7616,7 @@
       "sel": "away",
       "odds": 1.67,
       "book": "William Hill",
-      "status": "pending"
+      "status": "won"
      }
     ]
    },
@@ -7714,14 +7714,14 @@
       "sel": "away",
       "odds": 2.33,
       "book": "1xBet",
-      "status": "pending"
+      "status": "won"
      },
      {
       "market": "OU25",
       "sel": "over",
       "odds": 1.38,
       "book": "Nordic Bet",
-      "status": "pending"
+      "status": "won"
      }
     ]
    },
@@ -7783,14 +7783,14 @@
       "sel": "over",
       "odds": 1.67,
       "book": "1xBet",
-      "status": "pending"
+      "status": "lost"
      },
      {
       "market": "1X2",
       "sel": "home",
       "odds": 1.49,
       "book": "Pinnacle",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -7834,7 +7834,7 @@
       "sel": "under",
       "odds": 2.43,
       "book": "1xBet",
-      "status": "pending"
+      "status": "won"
      }
     ]
    },
@@ -7878,14 +7878,14 @@
       "sel": "under",
       "odds": 2.35,
       "book": "Unibet (SE)",
-      "status": "pending"
+      "status": "won"
      },
      {
       "market": "1X2",
       "sel": "home",
       "odds": 2.41,
       "book": "Pinnacle",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -7911,7 +7911,7 @@
       "sel": "under",
       "odds": 4.6,
       "book": "Betsson",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -7937,14 +7937,14 @@
       "sel": "under",
       "odds": 1.94,
       "book": "Unibet (SE)",
-      "status": "pending"
+      "status": "lost"
      },
      {
       "market": "1X2",
       "sel": "away",
       "odds": 6.4,
       "book": "Pinnacle",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    }
@@ -7990,14 +7990,14 @@
       "sel": "over",
       "odds": 1.33,
       "book": "William Hill",
-      "status": "pending"
+      "status": "won"
      },
      {
       "market": "1X2",
       "sel": "away",
       "odds": 5.5,
       "book": "Unibet (NL)",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -8077,7 +8077,7 @@
       "sel": "away",
       "odds": 3.75,
       "book": "Coolbet",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -8157,7 +8157,7 @@
       "sel": "under",
       "odds": 2.0,
       "book": "William Hill",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -8237,14 +8237,14 @@
       "sel": "under",
       "odds": 2.65,
       "book": "Betsson",
-      "status": "pending"
+      "status": "lost"
      },
      {
       "market": "1X2",
       "sel": "home",
       "odds": 2.07,
       "book": "1xBet",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -8270,14 +8270,14 @@
       "sel": "under",
       "odds": 2.49,
       "book": "1xBet",
-      "status": "pending"
+      "status": "won"
      },
      {
       "market": "1X2",
       "sel": "away",
       "odds": 1.7,
       "book": "1xBet",
-      "status": "pending"
+      "status": "won"
      }
     ]
    },
@@ -8339,7 +8339,7 @@
       "sel": "away",
       "odds": 2.69,
       "book": "GTbets",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -8365,7 +8365,7 @@
       "sel": "under",
       "odds": 1.91,
       "book": "William Hill",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -8453,7 +8453,7 @@
       "sel": "over",
       "odds": 1.72,
       "book": "1xBet",
-      "status": "pending"
+      "status": "won"
      }
     ]
    },
@@ -8551,7 +8551,7 @@
       "sel": "under",
       "odds": 1.46,
       "book": "Betsson",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -8595,14 +8595,14 @@
       "sel": "home",
       "odds": 1.99,
       "book": "Pinnacle",
-      "status": "pending"
+      "status": "won"
      },
      {
       "market": "OU25",
       "sel": "over",
       "odds": 1.52,
       "book": "Betsson",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -8628,7 +8628,7 @@
       "sel": "under",
       "odds": 2.5,
       "book": "William Hill",
-      "status": "pending"
+      "status": "won"
      }
     ]
    },
@@ -8746,14 +8746,14 @@
       "sel": "under",
       "odds": 2.25,
       "book": "1xBet",
-      "status": "pending"
+      "status": "lost"
      },
      {
       "market": "1X2",
       "sel": "away",
       "odds": 5.5,
       "book": "Unibet (SE)",
-      "status": "pending"
+      "status": "lost"
      }
     ]
    },
@@ -8823,9 +8823,9 @@
     "status": "scheduled",
     "score": null,
     "verified": false,
-    "completeness": 0.0,
-    "pub": "",
-    "note": "",
+    "completeness": 55.0,
+    "pub": "failed",
+    "note": "Insufficient data for a reliable prediction (completeness 55% < 60%)",
     "o25": null,
     "o35": null,
     "conf": null,
@@ -8840,10 +8840,10 @@
     "kickoff": "21:30",
     "status": "scheduled",
     "score": null,
-    "verified": false,
-    "completeness": 0.0,
-    "pub": "",
-    "note": "",
+    "verified": true,
+    "completeness": 90.0,
+    "pub": "withheld",
+    "note": "Prediction withheld - model output failed validation: DC/1X2 inconsistency",
     "o25": null,
     "o35": null,
     "conf": null,
@@ -8859,9 +8859,9 @@
     "status": "scheduled",
     "score": null,
     "verified": false,
-    "completeness": 0.0,
-    "pub": "",
-    "note": "",
+    "completeness": 55.0,
+    "pub": "failed",
+    "note": "Insufficient data for a reliable prediction (completeness 55% < 60%)",
     "o25": null,
     "o35": null,
     "conf": null,
@@ -8876,14 +8876,29 @@
     "kickoff": "21:45",
     "status": "scheduled",
     "score": null,
-    "verified": false,
-    "completeness": 0.0,
-    "pub": "",
+    "verified": true,
+    "completeness": 90.0,
+    "pub": "published",
     "note": "",
-    "o25": null,
+    "o25": 0.4846867629180089,
     "o35": null,
-    "conf": null,
-    "picks": []
+    "conf": "high",
+    "picks": [
+     {
+      "market": "1X2",
+      "sel": "home",
+      "odds": 4.36,
+      "book": "1xBet",
+      "status": "pending"
+     },
+     {
+      "market": "OU25",
+      "sel": "under",
+      "odds": 2.12,
+      "book": "1xBet",
+      "status": "pending"
+     }
+    ]
    },
    {
     "fid": "the-odds-api:1b63a3566be0565c98f62582f98a34e3",
@@ -8894,10 +8909,10 @@
     "kickoff": "21:45",
     "status": "scheduled",
     "score": null,
-    "verified": false,
-    "completeness": 0.0,
-    "pub": "",
-    "note": "",
+    "verified": true,
+    "completeness": 90.0,
+    "pub": "withheld",
+    "note": "Prediction withheld - model output failed validation: DC/1X2 inconsistency",
     "o25": null,
     "o35": null,
     "conf": null,
@@ -8912,14 +8927,29 @@
     "kickoff": "22:00",
     "status": "scheduled",
     "score": null,
-    "verified": false,
-    "completeness": 0.0,
-    "pub": "",
+    "verified": true,
+    "completeness": 90.0,
+    "pub": "published",
     "note": "",
-    "o25": null,
+    "o25": 0.5766712299542833,
     "o35": null,
-    "conf": null,
-    "picks": []
+    "conf": "high",
+    "picks": [
+     {
+      "market": "1X2",
+      "sel": "home",
+      "odds": 3.73,
+      "book": "Pinnacle",
+      "status": "pending"
+     },
+     {
+      "market": "OU25",
+      "sel": "over",
+      "odds": 2.07,
+      "book": "1xBet",
+      "status": "pending"
+     }
+    ]
    },
    {
     "fid": "the-odds-api:e9f3105b7b980e7b800be78818cfd37b",
@@ -8930,14 +8960,22 @@
     "kickoff": "22:15",
     "status": "scheduled",
     "score": null,
-    "verified": false,
-    "completeness": 0.0,
-    "pub": "",
+    "verified": true,
+    "completeness": 90.0,
+    "pub": "published",
     "note": "",
-    "o25": null,
+    "o25": 0.460770465599217,
     "o35": null,
-    "conf": null,
-    "picks": []
+    "conf": "high",
+    "picks": [
+     {
+      "market": "1X2",
+      "sel": "home",
+      "odds": 2.75,
+      "book": "Tipico",
+      "status": "pending"
+     }
+    ]
    }
   ],
   "2026-12-12": [
