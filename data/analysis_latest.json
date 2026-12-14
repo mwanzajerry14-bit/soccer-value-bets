@@ -1,13 +1,13 @@
 {
- "run_id": "analysis_2026-12-13_192413",
- "run_date": "2026-12-13",
- "generated_utc": "2026-12-13T19:24:13Z",
+ "run_id": "analysis_2026-12-14_212522",
+ "run_date": "2026-12-14",
+ "generated_utc": "2026-12-14T21:25:22Z",
  "version": "site-totals-1.0",
  "window": [
-  "2026-12-13",
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "counts": {
   "fixtures_discovered": 0,
@@ -17,7 +17,7 @@
   "ou55_candidates": 0,
   "snapshots": {},
   "settled": 0,
-  "unresolved": 120
+  "unresolved": 176
  },
  "notes": [
   "Tracked-leagues-only mode: the page does not claim a worldwide 100+ match scan.",
