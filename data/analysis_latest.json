@@ -1,7 +1,7 @@
 {
- "run_id": "analysis_2026-12-16_003911",
+ "run_id": "analysis_2026-12-16_153432",
  "run_date": "2026-12-16",
- "generated_utc": "2026-12-16T00:39:11Z",
+ "generated_utc": "2026-12-16T15:34:32Z",
  "version": "site-totals-1.0",
  "window": [
   "2026-12-16",
@@ -16,7 +16,7 @@
   "ou25_candidates": 0,
   "ou55_candidates": 0,
   "snapshots": {},
-  "settled": 138,
+  "settled": 0,
   "unresolved": 46
  },
  "notes": [
