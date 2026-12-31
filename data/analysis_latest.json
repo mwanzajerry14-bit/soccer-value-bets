@@ -1,13 +1,13 @@
 {
- "run_id": "analysis_2026-12-30_120923",
- "run_date": "2026-12-30",
- "generated_utc": "2026-12-30T12:09:23Z",
+ "run_id": "analysis_2026-12-31_123821",
+ "run_date": "2026-12-31",
+ "generated_utc": "2026-12-31T12:38:21Z",
  "version": "site-totals-1.0",
  "window": [
-  "2026-12-30",
   "2026-12-31",
   "2027-01-01",
-  "2027-01-02"
+  "2027-01-02",
+  "2027-01-03"
  ],
  "counts": {
   "fixtures_discovered": 0,
